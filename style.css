@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+    background-color: #0909799c;
+}
+.container{
+    /* border: 2px solid; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+   
+}
+.div1{
+ /* border: 2px solid; */
+ width: 25rem;
+ height: 20rem;
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ align-items: center;
+ gap: 1rem;
+ background-color: rgb(34, 80, 80);
+ border-radius: 1rem;
+ -webkit-border-radius: 1rem;
+ -moz-border-radius: 1rem;
+ -ms-border-radius: 1rem;
+ -o-border-radius: 1rem;
+ 
+}
+#emailinput, #passwordinput{
+    border: none;
+    outline: none;
+    height: 2rem;
+    width: 15rem;
+    padding-left: .5rem;
+    border-radius: .5rem;
+    -webkit-border-radius: .5rem;
+    -moz-border-radius: .5rem;
+    -ms-border-radius: .5rem;
+    -o-border-radius: .5rem;
+}
+#emailerror , #passworderror{
+  /* border: 2px solid; */
+    width: 14rem;
+    height: 1.4rem;
+    margin-top: -1rem;
+    font-size: 1rem;
+    font-weight: bold;
+    text-transform: lowercase;
+    color: rgb(240, 45, 45);
+}
+   
+
+#btn{
+    width: 7rem;
+    height: 2rem;
+    border-radius: .5rem;
+    -webkit-border-radius: .5rem;
+    -moz-border-radius: .5rem;
+    -ms-border-radius: .5rem;
+    -o-border-radius: .5rem;
+    border: none;
+    font-weight: bold;
+    background-color: rgba(255, 102, 0, 0.575);
+}
+#screen{
+    /* border: 2px solid; */
+
+    margin-top: .5rem;
+    width: 13rem;
+    height: 2rem;
+    text-align: center;
+    padding-top: .2rem;
+}
